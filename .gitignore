@@ -10,3 +10,9 @@ local.properties
 .venv/
 __pycache__/
 *.pyc
+# Local databases, logs and backups
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.backup*
